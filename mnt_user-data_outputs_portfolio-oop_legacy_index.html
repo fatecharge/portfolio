@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Personal Portfolio &amp; Bio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header id="top">
+        <h1>Kim Chae Un</h1>
+        <p>Computer Science Student | Aspiring Web Developer</p>
+
+        <nav>
+            <a href="#about">About Me</a> |
+            <a href="#skills">Skills &amp; Interests</a> |
+            <a href="#education">Education</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#appointment">Appointment</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="about" class="card">
+            <h2>About Me</h2>
+            <div class="bio-content">
+                <img src="random-person1.jpeg" alt="김채운 프로필 사진" class="profile-img">
+                <p>
+                    Hello! Welcome to my personal website.<br>
+                    I am currently learning web development and building my foundational skills in HTML.
+                </p>
+            </div>
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/pWC0SkDkGPA"
+                    title="HUFS Official Promotional Video (English)"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <section id="skills" class="card">
+            <div class="bio-content">
+                <h2>Skills &amp; Interests</h2>
+
+                <h3>Technical Skills</h3>
+                <ul>
+                    <li>HTML5 Markup</li>
+                    <li>Basic Terminal &amp; Git</li>
+                    <li>Problem Solving</li>
+                </ul>
+
+                <h3>Learning Goals</h3>
+                <ol>
+                    <li>Master HTML Structural Design</li>
+                    <li>Learn CSS Styling &amp; Layouts</li>
+                    <li>Implement Interactive JavaScript</li>
+                </ol>
+
+                <h3>Key Terminology</h3>
+                <dl>
+                    <dt>HTML</dt>
+                    <dd>HyperText Markup Language used to structure web pages.</dd>
+                    <dt>HTTP</dt>
+                    <dd>Hypertext Transfer Protocol used for transferring data across the web.</dd>
+                </dl>
+            </div>
+        </section>
+
+        <section id="education" class="card">
+            <div class="bio-content">
+                <h2>Education History</h2>
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th>Years</th>
+                            <th>Degree/Certificate</th>
+                            <th>Institution</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2024 - Present</td>
+                            <td>B.S. Computer Science</td>
+                            <td>Hankuk University of Foreign Studies</td>
+                        </tr>
+                        <tr>
+                            <td>2022 - 2024</td>
+                            <td>High School Diploma</td>
+                            <td>Mangpo High School</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="projects" class="card">
+            <div class="bio-content">
+                <h2>Featured Projects</h2>
+                <p>
+                    Check out my code repositories on
+                    <a href="https://github.com/fatecharge" target="_blank" rel="noopener noreferrer">Github</a>
+                </p>
+            </div>
+        </section>
+
+        <section id="appointment" class="card">
+            <div class="bio-content">
+                <h2>Schedule a Meeting / Preferred Time</h2>
+                <p>Fill out the form below to request a 1-on-1 office hour session or consultation.</p>
+
+                <form class="styled-form" action="#" method="post">
+                    <fieldset>
+                        <legend>Contact Information</legend>
+
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Jane Doe" required>
+
+                        <label for="user-email">Email Address:</label>
+                        <input type="email" id="user-email" name="user-email" placeholder="jane@example.com" required>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Appointment Details</legend>
+
+                        <label for="pref-date">Preferred Date:</label>
+                        <input type="date" id="pref-date" name="pref-date" required>
+
+                        <label for="pref-time">Preferred Time:</label>
+                        <input type="time" id="pref-time" name="pref-time" required>
+
+                        <label for="topic">Meeting Topic / Reason:</label>
+                        <select id="topic" name="topic">
+                            <option value="general">General Inquiry</option>
+                            <option value="project">Project Collaboration</option>
+                            <option value="tutoring">Peer Tutoring</option>
+                            <option value="other">Other</option>
+                        </select>
+
+                        <div class="radio-group">
+                            <label>Preferred Communication Method:</label>
+                            <input type="radio" id="online" name="method" value="online">
+                            <label for="online">Online (Zoom/Meet)</label><br>
+                            <input type="radio" id="inperson" name="method" value="inperson">
+                            <label for="inperson">In-Person (Campus)</label>
+                        </div>
+
+                        <label for="notes">Additional Notes:</label>
+                        <textarea id="notes" name="notes" rows="4" cols="50" placeholder="Please describe what you would like to discuss..."></textarea>
+                    </fieldset>
+
+                    <div class="form-buttons">
+                        <input type="submit" class="btn btn-primary" value="Submit Meeting Request">
+                        <input type="reset" class="btn btn-secondary" value="Reset Form">
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out to me through any of the channels below:</p>
+
+        Email: <a href="mailto:fatecharge@hufs.ac.kr">fatecharge@hufs.ac.kr</a><br>
+        Phone: <a href="tel:01071730163">+82 (010) 7173-0163</a>
+
+        <p><a href="#top">Back to Top ↑</a></p>
+    </footer>
+
+</body>
+</html>
